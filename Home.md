@@ -1,3 +1,5 @@
+<img src="https://github.com/woodfantasy/glimmer/blob/main/glimmer_logo.jpg?text=Glimmer" width="120" alt="Glimmer Logo">
+
 # Glimmer · Somatic Grounding
 > **Visuals for anxiety & breath.**
 
@@ -36,8 +38,7 @@ Long-press the **Living Nucleus** to ground yourself.
 * **Haptic Guidance:** Close your eyes and feel the **4-7-8 breathing rhythm** through precise Core Haptics vibrations.
 * **Digital Holding:** The nucleus expands and contracts with you, providing a safe container for your emotions.
 
-![Anchor State Screenshot]<img src="https://github.com/woodfantasy/glimmer/blob/main/Glimmer.jpg?text=App+Interface+Preview" width="400" alt="App Interface">
-*(Add your Anchor State screenshot here)*
+<img src="https://github.com/woodfantasy/glimmer/blob/main/Glimmer.jpg?text=App+Interface+Preview" width="400" alt="App Interface">
 
 ---
 
@@ -49,6 +50,10 @@ Long-press the **Living Nucleus** to ground yourself.
 
 ---
 
+* [Privacy Policy](Privacy-Policy)
+* [Contact Support](mailto:woodfantasy@gmail.com)
+
+<br>
 <div align="center">
 <sub>© 2026 VelvetBit. ALL RIGHTS RESERVED.</sub>
 </div>
