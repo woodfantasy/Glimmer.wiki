@@ -1,4 +1,4 @@
-<img src="https://github.com/woodfantasy/glimmer/blob/main/glimmer_logo.jpg?text=Glimmer" width="120" alt="Glimmer Logo">
+<div align="center"><img src="https://github.com/woodfantasy/glimmer/blob/main/glimmer_logo.jpg?text=Glimmer" width="120" alt="Glimmer Logo"></div>
 
 # Glimmer · Somatic Grounding
 > **Visuals for anxiety & breath.**
