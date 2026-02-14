@@ -1,7 +1,11 @@
 # Glimmer · Somatic Grounding
 > **Visuals for anxiety & breath.**
 
-[![Download on the App Store](https://img.shields.io/badge/Download_on_the-App_Store-black.svg?style=for-the-badge&logo=apple)](YOUR_APP_STORE_LINK_HERE)
+<p align="center">
+  <a href="https://apps.apple.com/app/id6759188690">
+    <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" height="50">
+  </a>
+</p>
 
 ---
 
@@ -32,7 +36,7 @@ Long-press the **Living Nucleus** to ground yourself.
 * **Haptic Guidance:** Close your eyes and feel the **4-7-8 breathing rhythm** through precise Core Haptics vibrations.
 * **Digital Holding:** The nucleus expands and contracts with you, providing a safe container for your emotions.
 
-![Anchor State Screenshot](LINK_TO_IMG_0197_HERE)
+![Anchor State Screenshot]<img src="https://github.com/woodfantasy/glimmer/blob/main/Glimmer.jpg?text=App+Interface+Preview" width="400" alt="App Interface">
 *(Add your Anchor State screenshot here)*
 
 ---
@@ -45,4 +49,6 @@ Long-press the **Living Nucleus** to ground yourself.
 
 ---
 
-© 2026 Glimmer Team.
+<div align="center">
+<sub>© 2026 VelvetBit. ALL RIGHTS RESERVED.</sub>
+</div>
